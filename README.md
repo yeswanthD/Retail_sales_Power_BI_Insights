@@ -31,6 +31,7 @@ The repository includes the following data files:
 | `SQL/retail_sales_analysis.sql` | SQL Server analysis script with 20 business and data-validation queries |
 | `PowerBI/DAX_Measures.md` | DAX reference for KPIs, time intelligence, ranking, and filter context |
 | `Insights/Business_Insights.md` | Business findings, recommendations, KPIs, and data limitations |
+| `Documentation/Data_Dictionary.md` | Source-field definitions, derived metrics, data-quality rules, and modeling guidance |
 
 The dataset includes transaction date/time, store, product details, quantity, and unit price. Revenue is calculated as `transaction_qty * unit_price`; it is not assumed to be a separate source column.
 
@@ -139,6 +140,8 @@ Retail_sales_Power_BI_Insights/
 │   └── DAX_Measures.md
 ├── Insights/
 │   └── Business_Insights.md
+├── Documentation/
+│   └── Data_Dictionary.md
 └── README.md
 ```
 
@@ -180,7 +183,7 @@ Retail_sales_Power_BI_Insights/
 ## Future Enhancements
 
 - Add the final Power BI `.pbix` report and dashboard screenshots.
-- Include a dedicated data dictionary and reproducible data model documentation.
+- Add reproducible data model documentation and refresh instructions.
 - Expand the analysis with product mix, basket, and store-level performance comparisons.
 - Add an executive summary of recommendations based on the dashboard.
 
